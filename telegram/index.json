@@ -7,7 +7,8 @@
   ],
   "@ProxyMTProto": [
     "https://t.me/proxy?server=ir-landofgods.fourie.co.uk&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
-    "https://t.me/proxy?server=94.184.39.150&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b"
+    "https://t.me/proxy?server=94.184.39.150&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b",
+    "https://t.me/proxy?server=trial3.proxytale.lol&port=443&secret=ee70bb8fb64b1557bc8c2a93606902d7e07472616e73706f727432342e7275"
   ],
-  "last_updated": 1795889175
+  "last_updated": 1795894570
 }
