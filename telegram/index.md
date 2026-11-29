@@ -1,6 +1,6 @@
 # [MahsaNet](https://t.me/mahsa_net)
 
-## Free Telegram Proxy (Last Update: 2026-11-29 19:06:11)
+## Free Telegram Proxy (Last Update: 2026-11-29 23:36:13)
 
 ### [ProxyMTProto](https://t.me/ProxyMTProto)
 
@@ -8,9 +8,7 @@
 
 #### [Proxy 2](tg://proxy?server=dl.linux-orgcv.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 3](tg://proxy?server=65.109.11.103&port=443&secret=dda67cd6add6276704167526bdea169979)
-
-#### [Proxy 4](tg://proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+#### [Proxy 3](tg://proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09)
 
 ### [ProxyDaemi](https://t.me/ProxyDaemi)
 
