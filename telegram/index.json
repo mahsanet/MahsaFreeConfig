@@ -2,5 +2,10 @@
   "@ProxyDaemi": [
     "https://t.me/proxy?server=api.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D"
   ],
-  "last_updated": 1796036931
+  "@ProxyMTProto": [
+    "https://t.me/proxy?server=www.artzxcb1000.info.&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
+    "https://t.me/proxy?server=5.222.12.116&port=8443&secret=dd104462821249bd7ac519130220c25d09",
+    "https://t.me/proxy?server=tg8.lava-pro.ru&port=443&secret=eef03739c4c35cebd9fb87e4508b98d5f07467382e6c6176612d70726f2e7275"
+  ],
+  "last_updated": 1796042168
 }
