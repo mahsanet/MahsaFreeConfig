@@ -1,9 +1,6 @@
 {
-  "@ProxyDaemi": [
-    "https://t.me/proxy?server=api.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D"
-  ],
   "@ProxyMTProto": [
     "https://t.me/proxy?server=ir.gta.cx&port=8443&secret=EERighJJvXrFGRMCIMjdCQ"
   ],
-  "last_updated": 1796130525
+  "last_updated": 1796134123
 }
