@@ -2,8 +2,5 @@
   "@ProxyDaemi": [
     "https://t.me/proxy?server=api.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D"
   ],
-  "@ProxyMTProto": [
-    "https://t.me/proxy?server=s-25207.nl10.h1clayd.click&port=25210&secret=7lvuN_Ou63PVeXx6h528rex3d3cubnZpZGlhLmNvbQ"
-  ],
-  "last_updated": 1796085374
+  "last_updated": 1796094376
 }
