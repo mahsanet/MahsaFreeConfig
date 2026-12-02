@@ -1,6 +1,7 @@
 {
   "@ProxyMTProto": [
-    "https://t.me/proxy?server=95.217.135.110&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
+    "https://t.me/proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "https://t.me/proxy?server=85.133.219.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   ],
-  "last_updated": 1796135914
+  "last_updated": 1796205976
 }
