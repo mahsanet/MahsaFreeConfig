@@ -4,7 +4,8 @@
     "https://t.me/proxy?server=85.133.219.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "https://t.me/proxy?server=5.222.48.88&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ",
     "https://t.me/proxy?server=85.133.219.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "https://t.me/proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
+    "https://t.me/proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
+    "https://t.me/proxy?server=https-dns.dnstls.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ"
   ],
-  "last_updated": 1796274367
+  "last_updated": 1796281564
 }
