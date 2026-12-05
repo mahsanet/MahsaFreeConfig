@@ -1,6 +1,6 @@
 # [MahsaNet](https://t.me/mahsa_net)
 
-## Free Telegram Proxy (Last Update: 2026-12-05 07:06:08)
+## Free Telegram Proxy (Last Update: 2026-12-05 07:36:05)
 
 ### [ProxyMTProto](https://t.me/ProxyMTProto)
 
@@ -14,22 +14,22 @@
 
 #### [Proxy 5](tg://proxy?server=5.222.31.158&port=8443&secret=dd104462821249bd7ac519130220c25d09)
 
-#### [Proxy 6](tg://proxy?server=91.107.172.243&port=8443&secret=dd79e344818749bd7ac519130220c25d09)
+#### [Proxy 6](tg://proxy?server=91.107.182.41&port=8443&secret=dd79e344818749bd7ac519130220c25d09)
 
-#### [Proxy 7](tg://proxy?server=91.107.182.41&port=8443&secret=dd79e344818749bd7ac519130220c25d09)
+#### [Proxy 7](tg://proxy?server=83.243.86.243&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ)
 
-#### [Proxy 8](tg://proxy?server=83.243.86.243&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ)
+#### [Proxy 8](tg://proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 9](tg://proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 9](tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 10](tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 10](tg://proxy?server=94.249.148.56&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ)
 
-#### [Proxy 11](tg://proxy?server=94.249.148.56&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ)
+#### [Proxy 11](tg://proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 12](tg://proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 12](tg://proxy?server=85.133.196.18&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 13](tg://proxy?server=85.133.196.18&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 13](tg://proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 14](tg://proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 14](tg://proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 15](tg://proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 15](tg://proxy?server=65.109.248.130&port=7980&secret=8O6wvZrcT9SpOZTuOyohaw)
