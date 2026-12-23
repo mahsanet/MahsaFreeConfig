@@ -1,26 +1,24 @@
 # [MahsaNet](https://t.me/mahsa_net)
 
-## Free Telegram Proxy (Last Update: 2026-12-23 17:37:11)
+## Free Telegram Proxy (Last Update: 2026-12-23 18:07:20)
 
 ### [ProxyMTProto](https://t.me/ProxyMTProto)
 
 #### [Proxy 1](tg://proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 2](tg://proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 2](tg://proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 3](tg://proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 3](tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 4](tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 4](tg://proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 5](tg://proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 5](tg://proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 6](tg://proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 6](tg://proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 7](tg://proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
+#### [Proxy 7](tg://proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
 
-#### [Proxy 8](tg://proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ)
-
-#### [Proxy 9](tg://proxy?server=web.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ)
+#### [Proxy 8](tg://proxy?server=web.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ)
 
 ### [ProxyDaemi](https://t.me/ProxyDaemi)
 
