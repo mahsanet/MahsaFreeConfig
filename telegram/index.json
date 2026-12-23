@@ -5,14 +5,12 @@
     "https://t.me/proxy?server=proxy-daemi-s1.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D"
   ],
   "@ProxyMTProto": [
-    "https://t.me/proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "https://t.me/proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
-    "https://t.me/proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
     "https://t.me/proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
-    "https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
     "https://t.me/proxy?server=62.60.223.35&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
     "https://t.me/proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
-    "https://t.me/proxy?server=web.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ"
+    "https://t.me/proxy?server=web.my-miner.info.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ",
+    "https://t.me/proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
   ],
-  "last_updated": 1798049240
+  "last_updated": 1798051034
 }
