@@ -1,12 +1,9 @@
 {
-  "@ProxyDaemi": [
-    "https://t.me/proxy?server=api.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D"
-  ],
   "@ProxyMTProto": [
     "https://t.me/proxy?server=85.133.219.116&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "https://t.me/proxy?server=62.60.223.30&port=8080&secret=EERighJJvXrFGRMCIMJdCQ",
     "https://t.me/proxy?server=85.133.196.165&port=8443&secret=EERighJJvXrFGRMCIMJdCQ",
     "https://t.me/proxy?server=Best-persian.ir.ayolavqisvajk-jj.info.&port=8443&secret=EERighJJvXrFGRMCIMJdCQ"
   ],
-  "last_updated": 1798650380
+  "last_updated": 1798652191
 }
