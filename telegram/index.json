@@ -2,5 +2,8 @@
   "@ProxyDaemi": [
     "https://t.me/proxy?server=91.234.147.235&port=2021&secret=7gAAAAAAAAAAAAAAAAAAAABiaXNjb3R0aS55ZWt0YW5ldC5jb20"
   ],
-  "last_updated": 1798796181
+  "@ProxyMTProto": [
+    "https://t.me/proxy?server=62.60.223.45&port=8080&secret=EERighJJvXrFGRMCIMJdCQ"
+  ],
+  "last_updated": 1798798130
 }
